@@ -1,3 +1,5 @@
+
+
 ### renderable
 * .bmf
 * .obj
@@ -19,7 +21,7 @@
 ### texture
 * .bmp
 * .tga
-* .dds
+* .dds (supported: DXT1, DXT3, DXT5, BGRA8, BGR8, BGR5A1, BGR565, Index8)
 * .lut
 * .acv
 
