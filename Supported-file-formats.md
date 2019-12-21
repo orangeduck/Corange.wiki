@@ -1,0 +1,53 @@
+### renderable
+* .bmf
+* .obj
+* .smd
+* .ply
+
+### skeleton
+* .skl
+
+### animation
+* . ani
+
+### cmesh
+* .col
+
+### terrain
+* .raw
+
+### texture
+* .bmp
+* .tga
+* .dds
+* .lut
+* .acv
+
+### shader
+* .vs
+* .fs
+* .gs
+* .tcs
+* .tes
+
+### config
+* .cgf
+
+### language
+* .lang
+
+### font
+* .fnt
+
+### material
+* .mat
+
+### effect
+* .effect
+
+### sound
+* .wav
+
+### music
+* .ogg
+* .mp3
