@@ -16,7 +16,7 @@
 * .col (renamed .obj format)
 
 ### terrain
-* .raw (grayscale 16bit image. [ImageMagic](https://ru.wikipedia.org/wiki/ImageMagick):`convert heightmap.png -colorspace gray -depth 16 GRAY:heightmap.raw`)
+* .raw ([ImageMagic](https://ru.wikipedia.org/wiki/ImageMagick):`convert heightmap.png -colorspace gray -depth 16 GRAY:heightmap.raw`)
 
 ### texture
 * .bmp
