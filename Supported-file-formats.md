@@ -2,25 +2,25 @@
 
 ### renderable
 * .bmf
-* .obj
+* .obj (the model must be triangulated)
 * .smd
 * .ply
 
 ### skeleton
-* .skl
+* .skl (renamed .smd format)
 
 ### animation
-* . ani
+* . ani (renamed .smd format)
 
 ### cmesh
-* .col
+* .col (renamed .obj format)
 
 ### terrain
-* .raw
+* .raw (grayscale 16bit image. [ImageMagic](https://ru.wikipedia.org/wiki/ImageMagick):`convert heightmap.png -colorspace gray -depth 16 GRAY:heightmap.raw`)
 
 ### texture
 * .bmp
-* .tga
+* .tga (RLE not supported)
 * .dds (supported: DXT1, DXT3, DXT5, BGRA8, BGR8, BGR5A1, BGR565, Index8)
 * .lut
 * .acv
@@ -33,13 +33,13 @@
 * .tes
 
 ### config
-* .cgf
+* .cfg
 
 ### language
 * .lang
 
 ### font
-* .fnt
+* .fnt 
 
 ### material
 * .mat
