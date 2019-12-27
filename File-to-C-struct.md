@@ -26,3 +26,8 @@ Third, tell Corange about the functions:
 ```
 asset_handler(number, "num", number_load_file, delete_number);
 ```
+
+Now you can use it:
+```
+number* num = asset_get(P("/number1.num"));
+```
