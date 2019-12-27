@@ -1,3 +1,4 @@
 ### Files formats
 * [Supported file formats](https://github.com/orangeduck/Corange/wiki/Supported-file-formats)
 * [Add support for a file format](https://github.com/orangeduck/Corange/wiki/Add-support-for-a-file-format)
+* [File to C struct](https://github.com/orangeduck/Corange/wiki/File-to-C-struct)
